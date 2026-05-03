@@ -1,0 +1,10 @@
+**PROCEDURE: main
+   Return Type: <void>
+   Formal Parameters:
+**BEGIN: Abstract Syntax Tree
+   Asgn:
+      LHS (Name : a <int>)
+      RHS (
+         Num : 5
+      )
+**END: Abstract Syntax Tree
