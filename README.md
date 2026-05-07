@@ -1,6 +1,6 @@
 # SCLP — Simple C-Like Language Processor
 
-A progressively built compiler for a subset of C, implemented in C++ using **Flex** (scanner) and **Bison** (parser). Developed across 6 assignments for CS302 (Compiler Design) at IIT Bombay, covering the full compilation pipeline from source text to MIPS/SPIM assembly.
+A progressively built compiler for a subset of C, implemented in C++ using **Flex** (scanner) and **Bison** (parser). Developed across 6 assignments for CS306 (Compiler Design) at IIT Bombay, covering the full compilation pipeline from source text to MIPS/SPIM assembly.
 
 ---
 
