@@ -67,25 +67,25 @@ This produces the `sclp` binary.
 
 ```bash
 # Parse only
-./sclp input.sclp
+./sclp input.c
 
 # Show AST
-./sclp --show-ast input.sclp
+./sclp --show-ast input.c
 
 # Show TAC
-./sclp --show-tac input.sclp
+./sclp --show-tac input.c
 
 # Show RTL
-./sclp --show-rtl input.sclp
+./sclp --show-rtl input.c
 
-# Show SPIM assembly (written to input.sclp.spim)
-./sclp --show-asm input.sclp
+# Show SPIM assembly (written to input.c.spim)
+./sclp --show-asm input.c
 ```
 
 Flags can be combined:
 
 ```bash
-./sclp --show-tac --show-rtl --show-asm input.sclp
+./sclp --show-tac --show-rtl --show-asm input.c
 ```
 
 ---
