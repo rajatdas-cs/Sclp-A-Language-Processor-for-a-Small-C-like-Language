@@ -2,11 +2,21 @@
 
 A progressively built compiler for a subset of C, implemented in C++ using **Flex** (scanner) and **Bison** (parser). Developed across 6 assignments for CS306 (Compiler Design) at IIT Bombay, covering the full compilation pipeline from source text to MIPS/SPIM assembly.
 
+<p align="center">
+  <img src="docs/pipeline.svg" alt="The compilation pipeline, stage by stage, with the file and flag behind each" width="100%">
+</p>
+
+<sub>Editable source: [`docs/pipeline.excalidraw`](docs/pipeline.excalidraw) — open at [excalidraw.com](https://excalidraw.com)</sub>
+
 ---
 
 ## Language Levels
 
 The source language is defined in 6 levels of increasing expressiveness.
+
+<p align="center">
+  <img src="docs/levels.svg" alt="Six language levels mapped to the six assignments" width="100%">
+</p>
 
 | Level | Feature additions |
 |-------|-------------------|
@@ -103,6 +113,7 @@ Flags can be combined:
 ├── symbol-table.*     # Symbol table
 ├── types.*            # Type system
 ├── Makefile
+├── docs/              # README diagrams (.svg) + editable Excalidraw sources
 └── test/              # Test programs (valid and invalid, per level)
 ```
 
